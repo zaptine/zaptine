@@ -29,13 +29,6 @@
 
 <sub>TypeScript · React · Vite · Tailwind — Supabase · PostgreSQL — PHP/Laravel · Firebase — WordPress/WooCommerce — Java · Python · C++ — plus networking (CCNA coursework) and ESP32/IoT interfaces</sub>
 
-### GitHub
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=zaptine&show_icons=true&hide_border=true&bg_color=00000000&title_color=5599dd&icon_color=5599dd" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaptine&layout=compact&hide_border=true&bg_color=00000000&title_color=5599dd" alt="Top languages" />
-</p>
-
 ### Currently
 
 - Open to **freelance projects** — web apps, business systems, online stores
